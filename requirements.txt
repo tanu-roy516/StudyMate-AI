@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain_community
+faiss-cpu
+pypdf
+langchain_google_genai
+langchain_core
+pydantic
